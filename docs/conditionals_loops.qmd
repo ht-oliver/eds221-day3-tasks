@@ -1,0 +1,81 @@
+---
+title: "Conditionals and Loops"
+author: "Henry Oliver"
+format: html
+---
+
+Task 1
+```{r}
+pm2_5 <- 48
+# Setting a set of messages to return based on range of values for air quality 
+
+if (pm2_5 < 100) {
+  print("Low to moderate risk")
+} else if (100 <= pm2_5 | pm2_5 < 150 ) {
+  print("Unhealthy for sensitive groups")
+} else if (pm2_5 >= 150) {
+  print("Health risk is present")
+} else { # Still runs without this
+  print("nothing")
+}
+
+
+```
+
+Task 2
+```{r}
+species <- "blue whale"
+
+if (species == "blue whale") {
+  print("You found a whale")
+}
+
+
+```
+
+Task 3
+```{r}
+base_burrito <- 6.50
+
+main_ingredient <- "veggie"
+
+if (main_ingredient == "veggie"){
+  print(base_burrito)
+} else if (main_ingredient == "chicken") {
+  print(base_burrito + 3)
+} else if (main_ingredient == "steak") {
+  print(base_burrito + 3.25)
+}
+
+```
+
+Task 4
+```{r}
+# I want a function that returns (what species/total fish)
+fish <- c(8, 10, 12, 23)
+total_fish <- sum(total_fish)
+
+goldfish <- fish[1]
+tetras <- fish[2]
+guppies <- fish[3]
+mollies <- fish[4]
+
+# i is taking on the 
+
+for ( i in seq_along(fish)) {
+ print((fish[i]/total_fish)*100)
+
+}
+```
+
+Task 5
+```{r}
+# print(month.name)
+
+for (i in seq_along(month.name)) {
+  print(paste(month.name[i], "is month", i))
+}
+
+
+```
+
